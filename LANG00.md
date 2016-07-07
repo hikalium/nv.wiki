@@ -47,9 +47,20 @@ if {conditional block}{statement}
 - else節にはまだ対応していません．
 - 真偽の判定は，C言語互換です(0が偽，それ以外は真)
 
+例：
+```
+a = 4; if {a < 5}{print a}; a = a + 2; if {a < 5}{print a};
+```
+- '4'とだけ出力されるはず
+- 後半のifは条件が偽なので実行されない
+
 ## for文(未実装)
 ```
 if {init block}{conditional block}{update block}{statement}
+```
+例：
+```
+
 ```
 
 ## 未実装だが実装予定の文法・機能
