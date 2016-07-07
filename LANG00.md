@@ -38,7 +38,7 @@
 ## if文
 ```
 if {conditional block}{statement}
-``
+```
 - else節にはまだ対応していません．
 - 真偽の判定は，C言語互換です(0が偽，それ以外は真)
 
