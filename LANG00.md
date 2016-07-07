@@ -56,11 +56,11 @@ a = 4; if {a < 5}{print a}; a = a + 2; if {a < 5}{print a};
 
 ## for文(未実装)
 ```
-if {init block}{conditional block}{update block}{statement}
+for {init block}{conditional block}{update block}{statement}
 ```
 例：
 ```
-
+for {i = 0}{i < 5}{i++}{print i}
 ```
 
 ## 未実装だが実装予定の文法・機能
