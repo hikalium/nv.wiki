@@ -63,6 +63,18 @@ for {init block}{conditional block}{update block}{statement}
 for {i = 0}{i < 5}{i++}{print i}
 ```
 
+## 優先順位の括弧
+例:
+```
+1 + 5 * -2
+= -9
+```
+
+```
+(1 + 5) * -2
+= -12
+```
+
 ## 未実装だが実装予定の文法・機能
 - 永続変数化演算子
 - 構造体
