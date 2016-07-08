@@ -61,8 +61,17 @@ for {init block}{conditional block}{update block}{statement}
 例：
 ```
 for {i = 0}{i < 5}{i++}{print i}
+0
+1
+2
+3
+4
 ```
 
+```
+sum = 0; for {i = 1}{i <= 100}{i++}{sum = sum + i}; print sum;
+5050
+```
 ## 優先順位の括弧
 例:
 ```
