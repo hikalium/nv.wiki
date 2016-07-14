@@ -84,6 +84,12 @@ sum = 0; for {i = 1}{i <= 100}{i++}{sum = sum + i}; print sum;
 = -12
 ```
 
+## print文
+- 恒例の
+```
+print "Hello, World!";
+```
+
 ## 未実装だが実装予定の文法・機能
 - 永続変数化演算子
 - 構造体
