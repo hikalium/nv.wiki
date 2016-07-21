@@ -35,7 +35,7 @@
 
 ### 変数
 - 使用できる型は以下の通りです
-`整数型`
+`整数型, 文字列型`
 - 変数は宣言なしに代入先として使用することができます．
 - 演算子と同名の変数は作成できません
 - 一度も代入されていない変数を，式中で参照することはできません．
@@ -54,7 +54,7 @@ a = 4; if {a < 5}{print a}; a = a + 2; if {a < 5}{print a};
 - '4'とだけ出力されるはず
 - 後半のifは条件が偽なので実行されない
 
-## for文(未実装)
+## for文
 ```
 for {init block}{conditional block}{update block}{statement}
 ```
@@ -93,7 +93,6 @@ print "Hello, World!";
 ## 未実装だが実装予定の文法・機能
 - 永続変数化演算子
 - 構造体
-- for文
 
 ## コード例
 - [FizzBuzz](https://ja.wikipedia.org/wiki/Fizz_Buzz)
