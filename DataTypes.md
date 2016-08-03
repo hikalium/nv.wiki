@@ -1,3 +1,12 @@
+## RealTypeとActType
+- RealType
+ - その項自体の型。VariableはVariable.
+- ActType
+ - その項が振舞う型。これは、操作によって異なる。
+ - たとえば、Variable型は
+  - 読み取り時は格納されている値の型として振舞う
+  - 書き込み時はVariable型として振舞う
+
 ## NV処理系でサポートされるデータ型
 ### 変数型
 #### エイリアス VAlias
