@@ -3,6 +3,7 @@
 ### LMNtalとは
 - http://www.ueda.info.waseda.ac.jp/lmntal/pukiwiki.php
 - http://www.ueda.info.waseda.ac.jp/lmntal/lavit/index.php
+- https://www.jstage.jst.go.jp/article/jssst/25/2/25_2_2_47/_pdf
 - 早稲田大学上田研究室の成果。
 - 階層的グラフ書き換えによるモデル検査言語。
  - グラフ「書き換え」というあたりが非常にProlog的。実際そういう感じの言語のようだ。
