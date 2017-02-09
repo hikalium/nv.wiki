@@ -1,10 +1,11 @@
 ## Node Type
 保存データ（つまりグラフ構造）のノードにおけるデータの区別。
 以下の4つしか定義しない。
+- kNone
 - kRelation
 - kBLOB
-- kInteger
 - kString
+- kInteger
 
 ## TermType
 ノードがどんな意味のデータを持っているのかという区別。TermTypeそれ自体が一つのノード。これに対して
