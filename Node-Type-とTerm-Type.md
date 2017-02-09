@@ -12,3 +12,7 @@
 (何かのノード) -- NODEID_TERM_TYPE --> (TermTypeを説明する文字列が入ったノード)
 ```
 とすれば、（何かのノード）のTermTypeを指定できる。
+- Array
+- Variable
+- Op
+- StrLiteral(kString)
