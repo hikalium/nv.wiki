@@ -15,4 +15,4 @@
 - Array
 - Variable
 - Op
-- StrLiteral(kStringのうち、文法上文字列として扱ってほしいということを強調する)
+- StrLiteral(kStringのうち、文法上文字列として扱うことを強制する)
