@@ -69,7 +69,7 @@ for {i = 0}{i < 5}{i++}{print i}
 ```
 
 ```
-sum = 0; for {i = 1}{i <= 100}{i++}{sum = sum + i}; print sum;
+sum = 0; for {i = 1}{i <= 100}{i = i + 1}{sum = sum + i}; print sum;
 5050
 ```
 ## 優先順位の括弧
