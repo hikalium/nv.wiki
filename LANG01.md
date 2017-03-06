@@ -42,9 +42,7 @@ nvのスコープは、動的ブロックスコープである。ある変数は
 
 - NV_STATIC_ROOT (固定UUID)
   - NV_CONTEXT (実行環境。これを1単位として止めたり動かしたりする)
-    - evalStack = [
-      
-    ]
+    - evalStack[]
 
 ### NV_CONTEXT
 evalStackが存在する。
