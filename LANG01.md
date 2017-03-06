@@ -41,14 +41,11 @@ nvのスコープは、動的ブロックスコープである。ある変数は
 ## 実行環境の構造
 
 - NV_STATIC_ROOT (固定UUID)
-  - NV_ENV (実行環境。これを1単位として止めたり動かしたりする)
-    - NV_CONTEXT (スコープに相当。ネスト可能。)
-      - NV_CONTEXT
-        - ...
+  - NV_CONTEXT (実行環境。これを1単位として止めたり動かしたりする)
+    - evalStack = [
+      
+    ]
 
 ### NV_CONTEXT
-そのコンテキストの親も保持している。もっとも上の親はNV_ENVになる。
-
-### NV_ENV
-NV_ENVには、evalStackが存在する。
-
+evalStackが存在する。
+evalStackの各要素に、スコープオブジェクトが存在する。
