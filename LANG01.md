@@ -46,3 +46,9 @@ nvのスコープは、動的ブロックスコープである。ある変数は
       - NV_CONTEXT
         - ...
 
+### NV_CONTEXT
+そのコンテキストの親も保持している。もっとも上の親はNV_ENVになる。
+
+### NV_ENV
+NV_ENVには、evalStackが存在する。
+
