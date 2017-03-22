@@ -30,9 +30,9 @@
 - ただし、コンテキストに存在する変数名として解釈可能で、かつリテラルで書かれていなかった文字列は、すべて変数に変換されてから上記作業が行われる。
 ```
 if(!isLiteralString(n)){
-  if(isVariable(n)) return getPrimVal(getVariableData(n));
-  if(isPath(n)) return getPrimVal(getPathTargetData(n));
+  n = getVariableData(n);
 }
+if(isPath(n)) return getPrimVal(getPathTargetData(n));
 return n;
 ```
 
