@@ -2,21 +2,53 @@
 - nv/experimentalのデフォルト言語
 - （nv/experimentalでは、構文や演算子を自由に追加する機能は重視されていない（できるけれども））
 
+### ノードが持てるデータ型(NodeType)
+- None
+- Relation
+- BLOB
+- String
+- Integer
+
+### ノードの振る舞いを規定する型(TermType)
+- (指定なし)
+- Array
+- Variable
+- Op
+- Path
+
 ### 値そのもの(primVal)か、値への参照(refVal)か
-- 将来的にはVariableもPathに統合可能？
+```
+将来的にはVariableもPathに統合可能？
+```
 - refVal: TermTypeがVariableもしくはPathであるNode
   - refValに対しては、参照も代入もできる。
 - primVal: refValでないNodeのこと
   - primValに対して代入することはできない。
+
 #### getPrimVal
 - refValが指し示すprimValを返す。もし、もともとprimValだった場合はそれを返す。
 - ただし、コンテキストに存在する変数名として解釈可能で、かつリテラルで書かれていなかった文字列は、すべて変数に変換されてから上記作業が行われる。
+```
+if(!isLiteralString(n)){
+  if(isVariable(n)) return getPrimVal(getVariableData(n));
+  if(isPath(n)) return getPrimVal(getPathTargetData(n));
+}
+return n;
+```
+
+
+
+
+
+
+
 
 
 ### ドット演算子
 ```
 p.q.r
 .p.q.r
+```
 ```
 - if ドット演算子の左辺がパスオブジェクトなら
   - 右辺を左辺のパスに追加する
@@ -26,7 +58,7 @@ p.q.r
   - 左辺が指すノードを起点とするパスを作成し、それに右辺を追加する
 - else
   - エラー
-
+```
 ### 等しいことと等しくないこと
 二種類の考え方がある
 
@@ -34,6 +66,11 @@ p.q.r
 2. そのIDが表現するデータが、値として等しい（IDは等しくなくてもいい）
 
 1が成立するなら2も成立するが、逆は成り立たない。
+```
+逆は成り立たないけれど、それに遭遇した時にマージしてしまえばいいのでは？
+ノードの値は作成後不変である、という制約をつける必要がある。
+（現在のところ、Relationが不変ではない。）
+```
 
 それぞれ以下の関数で表現される。
 
