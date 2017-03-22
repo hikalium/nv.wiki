@@ -2,6 +2,17 @@
 - nv/experimentalのデフォルト言語
 - （nv/experimentalでは、構文や演算子を自由に追加する機能は重視されていない（できるけれども））
 
+### 値そのもの(primVal)か、値への参照(refVal)か
+- 将来的にはVariableもPathに統合可能？
+- refVal: TermTypeがVariableもしくはPathであるNode
+  - refValに対しては、参照も代入もできる。
+- primVal: refValでないNodeのこと
+  - primValに対して代入することはできない。
+#### getPrimVal
+- refValが指し示すprimValを返す。もし、もともとprimValだった場合はそれを返す。
+- ただし、コンテキストに存在する変数名として解釈可能で、かつリテラルで書かれていなかった文字列は、すべて変数に変換されてから上記作業が行われる。
+
+
 ### ドット演算子
 ```
 p.q.r
