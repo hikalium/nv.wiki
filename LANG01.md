@@ -10,11 +10,13 @@
 - Integer
 
 ### ノードの振る舞いを規定する型(TermType)
+カッコ内は、TermTypeが指定されるノードが持つべきNodeType(Anyならば、いずれでも可)
 - (指定なし)
-- Array
-- Variable
-- Op
-- Path
+- Array(Any)
+- Variable(Any)
+- Op(Any)
+- Path(Any)
+- ID(String)
 
 ### 値そのもの(primVal)か、値への参照(refVal)か
 ```
