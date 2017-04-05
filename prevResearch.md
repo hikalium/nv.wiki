@@ -18,7 +18,7 @@
 
 - (05098.pdf)[階層グラフ書換え言語LMNtal処理系における非同期実行の実現](http://www.nue.riec.tohoku.ac.jp/jssst2005/papers/05098.pdf)
 - (25_2_47.pdf)[階層グラフ書き換え言語LMNtalの処理系](https://www.jstage.jst.go.jp/article/jssst/25/2/25_2_2_47/_pdf)
-- [LMNtal並列モデル検査における状態生成数削減および高速化](https://www.jstage.jst.go.jp/article/tjsai/29/1/29_B-TS13_7/_pdf)
+- (29_B-TS13_7)[LMNtal並列モデル検査における状態生成数削減および高速化](https://www.jstage.jst.go.jp/article/tjsai/29/1/29_B-TS13_7/_pdf)
 
 ### REGREL
 - 東達軌, 武田正之 （東京理科大学）
