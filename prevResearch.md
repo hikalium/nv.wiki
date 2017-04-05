@@ -15,3 +15,6 @@
 ### REGREL
 - ソースコード: https://bitbucket.org/htk16/regrel/src
   - Python
+
+## 並行（並列）計算関連
+- [Models and Languages for Parallel Computation](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.28.1801&rep=rep1&type=pdf)
