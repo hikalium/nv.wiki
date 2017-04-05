@@ -9,9 +9,20 @@
   - [Dactl: A computational model and compiler target language based on graph reduction](https://www.fujitsu.com/uk/Images/ICL-Technical-Journal-v05i03.pdf#page=153)
 
 ### LMNtal
-- 
-- ソースコード: https://github.com/lmntal/lmntal-compiler
+- 早稲田大学上田研究室の成果
+- GitHub: https://github.com/lmntal
   - Java
+- 階層的グラフ書き換えによるモデル検査言語。
+  - グラフ「書き換え」というあたりが非常にProlog的。実際そういう感じの言語のようだ。
+- グラフ構造に加え、「膜」(membrane)というものを導入している。これにより、書き換えルールなどのグループ化・階層化を行っている
+
+- [階層グラフ書換え言語LMNtal処理系における非同期実行の実現](http://www.nue.riec.tohoku.ac.jp/jssst2005/papers/05098.pdf)
+  - 05098.pdf
+
+- [階層グラフ書き換え言語LMNtalの処理系](https://www.jstage.jst.go.jp/article/jssst/25/2/25_2_2_47/_pdf)
+  - 25_2_47.pdf
+
+- [LMNtal並列モデル検査における状態生成数削減および高速化](https://www.jstage.jst.go.jp/article/tjsai/29/1/29_B-TS13_7/_pdf)
 
 ### REGREL
 - 東達軌, 武田正之 （東京理科大学）
